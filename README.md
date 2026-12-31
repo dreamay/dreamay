@@ -29,7 +29,10 @@
 | **应用 & Web** | Swift · SwiftUI · JavaScript · HTML/CSS · Hugo · Hexo |
 
 <p>
-  <img alt="OpenAI" src="./openai.png" width="48" height="48" />&nbsp; <img alt="StarRocks" src="./starrocks.png" width="48" height="48" />&nbsp; <img alt="Java, Python, Swift, MySQL, Linux, Docker, Git" src="https://skillicons.dev/icons?i=java,python,swift,mysql,linux,docker,git&perline=9" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./tech-stack-dark.png" />
+    <img alt="OpenAI, StarRocks, Java, Python, Swift, MySQL, Linux, Docker, Git" src="./tech-stack-light.png" width="496" height="48" />
+  </picture>
 </p>
 
 ## 🚀 个人作品 · Building
